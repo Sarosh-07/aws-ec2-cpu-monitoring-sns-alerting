@@ -1,0 +1,18 @@
+AWS EC2 CPU Monitoring Lab — Commands
+
+1. Update package metadata (optional):
+sudo dnf update -y
+
+2. Install stress-ng:
+sudo dnf install -y stress-ng
+
+3. Monitor system processes and CPU utilization:
+top
+
+4. Generate CPU workload for 180 seconds:
+stress-ng --cpu $(nproc) --timeout 180s &
+
+Notes:
+- Run these commands on the Amazon Linux 2023 EC2 instance.
+- The CPU stress command was used to generate load for CloudWatch monitoring.
+- Exit top by pressing q.
